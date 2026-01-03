@@ -1,0 +1,22 @@
+# Environment-specific configs (contain EC2 IPs and secrets)
+config/production.yml
+config/staging.yml
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+terraform.tfvars
+
+# SSH Keys for EC2
+*.pem
+*.key
+
+# SSL Certificates
+*.crt
+*.csr
+
+# OS files
+.DS_Store
+Thumbs.db
